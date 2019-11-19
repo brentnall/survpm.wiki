@@ -23,8 +23,8 @@ The current version focuses on assessment of calibration, and uses and implement
 
 Future work will focus on:
 
-- Speeding up the assessment of calibration through time. A for loop in the function *tdepcal* is the current rate limiting step.
-- Extending the summary() function
+- Speeding up the assessment of calibration through time. A for loop in the function `tdepcal` is the current rate limiting step.
+- Extending the `summary()` function
 - Adding in the ability to assess crude risk
 - Adding in the ability to assess net risk
 - Adding in tests for discrimination
